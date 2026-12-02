@@ -175,7 +175,7 @@ test("everything a public repository owes a reader is present", () => {
     assert.ok(existsSync(join(ROOT, file)), `${file} is missing, and a public fork needs it`);
   }
   const licence = readFileSync(join(ROOT, "LICENSE"), "utf8");
-  assert.ok(licence.includes("Zero-Clause BSD"), "the licence is not the one package.json declares");
+  assert.ok(licence.startsWith("MIT License"), "the licence is not the one package.json declares");
 });
 
 test("a fresh copy of the engine does not silently undo what we changed in it", () => {
@@ -207,7 +207,7 @@ test("looper is still private, which is the one flag left to flip", () => {
   const asObject = held === null || typeof held !== "object" ? {} : held;
   assert.equal(
     Object.getOwnPropertyDescriptor(asObject, "license")?.value,
-    "0BSD",
+    "MIT",
     "the licence field and the LICENSE file have to agree",
   );
   assert.equal(

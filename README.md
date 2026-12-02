@@ -219,5 +219,6 @@ is making a claim that is expensive to fake.
 
 ## Licence
 
-[Zero-Clause BSD](LICENSE). Use it, change it, ship it, sell it. No attribution
-required, no conditions at all.
+[MIT](LICENSE). Use it, change it, ship it, sell it. Keep the copyright and
+licence notice with any copy. The vendored engine in `vendor/rust-law` keeps its
+own Zero-Clause BSD licence.
