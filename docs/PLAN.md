@@ -3830,6 +3830,12 @@ false positive gets the tool switched off and then nothing else matters.
 
 ## The licence, and what going public actually needs
 
+**Changed 2026-12-02: MIT.** The decision below is kept as it was written. Looper
+itself is now MIT: the only condition is that the copyright and licence notice
+travel with every copy. `vendor/rust-law` stays 0BSD under its own `LICENSE`,
+which MIT code may include without conflict. Copies taken before this date keep
+the 0BSD grant they came with.
+
 **Resolved 2026-08-17: Zero-Clause BSD.** The brief was that anyone can use the
 code exactly as they want, and 0BSD is the only common licence that means that
 without a condition attached: use, copy, modify, distribute, sell, no
